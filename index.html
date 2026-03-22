@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Er.Ashish Kumar – Digital Marketing Expert, SEO Executive, Web Developer &amp; Graphic Designer."/>
+<meta name="keywords" content="Digital Marketing, SEO, Web Developer, Graphic Designer, Er.Ashish Kumar Portfolio"/>
+<meta name="author" content="Ashish Kumar"/>
+<meta property="og:title" content="Ashish Kumar | Digital Marketing &amp; SEO Expert"/>
+<meta property="og:type" content="website"/>
+<title>Ashish Kumar | Digital Marketing · SEO · Web Developer · Designer</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+
+:root{
+  --blue:#2563eb;
+  --blue-dark:#1d4ed8;
+  --blue-light:#eff6ff;
+  --blue-pale:#dbeafe;
+  --teal:#0d9488;
+  --teal-light:#f0fdfa;
+  --orange:#f97316;
+  --orange-light:#fff7ed;
+  --dark:#0f172a;
+  --dark2:#1e293b;
+  --gray:#64748b;
+  --gray-light:#94a3b8;
+  --border:#e2e8f0;
+  --white:#ffffff;
+  --bg:#f8fafc;
+  --font-head:'Georgia',serif;
+  --font-body:'Segoe UI',system-ui,sans-serif;
+}
+
+html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--dark);font-family:var(--font-body);overflow-x:hidden;}
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-thumb{background:var(--blue);border-radius:2px;}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:rgba(255,255,255,0.95);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  display:flex;justify-content:space-between;align-items:center;
+  padding:0 60px;height:68px;
+}
+.logo{
+  font-family:var(--font-head);font-size:1.5rem;
+  color:var(--dark);text-decoration:none;font-weight:700;
+}
+.logo span{color:var(--blue);}
+.nav-ul{display:flex;gap:36px;list-style:none;}
+.nav-ul a{
+  font-size:0.82rem;font-weight:500;letter-spacing:0.5px;
+  color:var(--gray);text-decoration:none;
+  transition:color 0.2s;
+}
+.nav-ul a:hover{color:var(--blue);}
+.nav-hire{
+  background:var(--blue);color:var(--white);
+  padding:9px 22px;border-radius:6px;font-size:0.82rem;
+  font-weight:600;text-decoration:none;
+  transition:background 0.2s,transform 0.2s;
+}
+.nav-hire:hover{background:var(--blue-dark);transform:translateY(-1px);}
+.hbg{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
+.hbg span{display:block;width:22px;height:2px;background:var(--dark);border-radius:1px;transition:all 0.3s;}
+
+/* ── HERO ── */
+#hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;
+  padding:100px 60px 60px;
+  background:var(--white);
+  position:relative;overflow:hidden;
+}
+#hero::before{
+  content:'';position:absolute;
+  top:-120px;right:-120px;
+  width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,var(--blue-pale),transparent 70%);
+  z-index:0;
+}
+#hero::after{
+  content:'';position:absolute;
+  bottom:-80px;left:-80px;
+  width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,#f0fdfa,transparent 70%);
+  z-index:0;
+}
+.hero-left{position:relative;z-index:1;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--blue-light);border:1px solid var(--blue-pale);
+  color:var(--blue);font-size:0.75rem;font-weight:600;
+  letter-spacing:0.5px;padding:6px 14px;border-radius:20px;
+  margin-bottom:24px;
+  animation:fadeUp 0.6s ease forwards;
+}
+.hero-badge::before{content:'●';font-size:0.5rem;animation:blink 1.5s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0.3;}}
+.hero-name{
+  font-family:var(--font-head);
+  font-size:clamp(2.8rem,5vw,4.2rem);
+  font-weight:700;line-height:1.1;
+  color:var(--dark);margin-bottom:16px;
+  animation:fadeUp 0.6s ease 0.1s both;
+}
+.hero-name span{color:var(--blue);}
+.hero-role{
+  font-size:1.05rem;font-weight:400;
+  color:var(--gray);margin-bottom:24px;line-height:1.6;
+  animation:fadeUp 0.6s ease 0.2s both;
+}
+.hero-role strong{color:var(--teal);font-weight:600;}
+.hero-desc{
+  font-size:0.92rem;color:var(--gray);
+  line-height:1.8;max-width:460px;margin-bottom:40px;
+  animation:fadeUp 0.6s ease 0.3s both;
+}
+.hero-btns{
+  display:flex;gap:14px;flex-wrap:wrap;
+  animation:fadeUp 0.6s ease 0.4s both;
+}
+.btn-blue{
+  padding:13px 28px;background:var(--blue);color:var(--white);
+  border-radius:8px;font-size:0.85rem;font-weight:600;
+  text-decoration:none;border:2px solid var(--blue);
+  transition:all 0.25s;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-blue:hover{background:var(--blue-dark);border-color:var(--blue-dark);transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,99,235,0.25);}
+.btn-outline-blue{
+  padding:13px 28px;background:transparent;color:var(--blue);
+  border-radius:8px;font-size:0.85rem;font-weight:600;
+  text-decoration:none;border:2px solid var(--blue-pale);
+  transition:all 0.25s;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-outline-blue:hover{border-color:var(--blue);background:var(--blue-light);transform:translateY(-2px);}
+
+/* HERO RIGHT */
+.hero-right{
+  position:relative;z-index:1;
+  display:flex;justify-content:center;align-items:center;
+  animation:fadeLeft 0.8s ease 0.3s both;
+}
+.profile-card{
+  background:var(--white);
+  border-radius:24px;
+  box-shadow:0 4px 6px rgba(0,0,0,0.04),0 20px 60px rgba(37,99,235,0.1);
+  padding:40px 32px;
+  text-align:center;
+  width:300px;
+  position:relative;
+  border:1px solid var(--border);
+}
+.profile-ring{
+  width:140px;height:140px;border-radius:50%;
+  background:linear-gradient(135deg,var(--blue),var(--teal));
+  padding:3px;margin:0 auto 20px;
+  display:block;
+}
+.profile-ring img{
+  width:100%;height:100%;border-radius:50%;
+  object-fit:cover;border:3px solid var(--white);display:block;
+}
+.profile-name{font-family:var(--font-head);font-size:1.3rem;font-weight:700;color:var(--dark);margin-bottom:6px;}
+.profile-title{font-size:0.78rem;color:var(--gray);line-height:1.5;margin-bottom:20px;}
+.profile-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:20px;}
+.chip{font-size:0.68rem;font-weight:600;padding:4px 10px;border-radius:20px;}
+.chip-blue{background:var(--blue-light);color:var(--blue);}
+.chip-teal{background:var(--teal-light);color:var(--teal);}
+.chip-orange{background:var(--orange-light);color:var(--orange);}
+.profile-divider{height:1px;background:var(--border);margin:16px 0;}
+.profile-stat-row{display:flex;justify-content:space-around;}
+.p-stat-n{font-family:var(--font-head);font-size:1.4rem;font-weight:700;color:var(--blue);}
+.p-stat-l{font-size:0.65rem;color:var(--gray-light);letter-spacing:0.5px;}
+.float-badge{
+  position:absolute;
+  background:var(--white);border-radius:12px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.1);
+  padding:10px 14px;font-size:0.72rem;font-weight:600;
+  display:flex;align-items:center;gap:8px;
+  animation:float 3s ease-in-out infinite;
+}
+.float-badge.fb1{top:-16px;right:-24px;color:var(--teal);animation-delay:0s;}
+.float-badge.fb2{bottom:32px;left:-32px;color:var(--blue);animation-delay:1s;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+
+/* ── STATS ── */
+.stats-strip{
+  background:var(--dark);
+  display:grid;grid-template-columns:repeat(4,1fr);
+}
+.ss-item{
+  padding:40px 24px;text-align:center;
+  border-right:1px solid rgba(255,255,255,0.06);
+  transition:background 0.3s;
+}
+.ss-item:last-child{border-right:none;}
+.ss-item:hover{background:rgba(37,99,235,0.1);}
+.ss-n{font-family:var(--font-head);font-size:2.8rem;font-weight:700;color:var(--blue);line-height:1;}
+.ss-l{font-size:0.72rem;color:var(--gray-light);letter-spacing:1px;text-transform:uppercase;margin-top:6px;}
+
+/* ── SECTION COMMON ── */
+.section{padding:100px 60px;max-width:1140px;margin:0 auto;}
+.sec-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--blue-light);color:var(--blue);
+  font-size:0.72rem;font-weight:700;letter-spacing:1px;
+  text-transform:uppercase;padding:5px 14px;border-radius:20px;
+  margin-bottom:16px;
+}
+.sec-title{
+  font-family:var(--font-head);
+  font-size:clamp(2rem,3.5vw,2.8rem);
+  font-weight:700;color:var(--dark);
+  margin-bottom:12px;line-height:1.2;
+}
+.sec-title span{color:var(--blue);}
+.sec-sub{font-size:0.9rem;color:var(--gray);max-width:480px;line-height:1.8;margin-bottom:60px;}
+
+/* ── ABOUT ── */
+#about{background:var(--bg);}
+#about .section{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;padding-top:100px;padding-bottom:100px;}
+.about-img-wrap{position:relative;}
+.about-img-main{
+  width:100%;border-radius:20px;
+  object-fit:cover;display:block;
+  box-shadow:0 20px 60px rgba(37,99,235,0.12);
+  aspect-ratio:4/5;
+}
+.about-img-card{
+  position:absolute;bottom:-24px;right:-24px;
+  background:var(--white);border-radius:16px;
+  box-shadow:0 8px 32px rgba(0,0,0,0.1);
+  padding:16px 20px;
+  display:flex;align-items:center;gap:12px;
+  border:1px solid var(--border);
+}
+.about-img-card-icon{font-size:1.6rem;}
+.aic-n{font-size:1.2rem;font-weight:700;color:var(--blue);}
+.aic-l{font-size:0.7rem;color:var(--gray);}
+.about-list{display:flex;flex-direction:column;gap:16px;margin:32px 0 40px;}
+.ab-row{display:flex;gap:14px;align-items:flex-start;}
+.ab-icon{
+  width:38px;height:38px;border-radius:10px;
+  background:var(--blue-light);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;flex-shrink:0;margin-top:2px;
+}
+.ab-text{font-size:0.88rem;color:var(--gray);line-height:1.7;}
+.ab-text strong{color:var(--dark);display:block;font-size:0.9rem;margin-bottom:2px;}
+
+/* ── SKILLS ── */
+#skills{background:var(--white);}
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;}
+.skill-cat{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:16px;padding:32px;
+  transition:all 0.3s;
+  box-shadow:0 2px 8px rgba(0,0,0,0.04);
+}
+.skill-cat:hover{border-color:var(--blue);box-shadow:0 8px 32px rgba(37,99,235,0.08);transform:translateY(-4px);}
+.sk-head{display:flex;align-items:center;gap:12px;margin-bottom:24px;}
+.sk-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+}
+.sk-icon.blue{background:var(--blue-light);}
+.sk-icon.teal{background:var(--teal-light);}
+.sk-icon.orange{background:var(--orange-light);}
+.sk-icon.dark{background:#f1f5f9;}
+.sk-title{font-size:1rem;font-weight:700;color:var(--dark);}
+.sk-bar-wrap{margin-bottom:16px;}
+.sk-bar-top{display:flex;justify-content:space-between;font-size:0.8rem;color:var(--gray);margin-bottom:6px;}
+.sk-bar-top span:last-child{color:var(--blue);font-weight:600;}
+.sk-track{height:8px;background:var(--border);border-radius:4px;overflow:hidden;}
+.sk-fill{height:100%;border-radius:4px;width:0;transition:width 1.6s cubic-bezier(0.25,1,0.5,1);}
+.fill-blue{background:linear-gradient(90deg,var(--blue),#60a5fa);}
+.fill-teal{background:linear-gradient(90deg,var(--teal),#2dd4bf);}
+.fill-orange{background:linear-gradient(90deg,var(--orange),#fb923c);}
+.fill-dark{background:linear-gradient(90deg,#475569,#94a3b8);}
+
+/* ── EXPERIENCE ── */
+#experience{background:var(--bg);}
+.exp-grid{display:flex;flex-direction:column;gap:0;}
+.exp-row{
+  display:grid;grid-template-columns:180px 1fr;gap:40px;
+  padding:40px 0;border-bottom:1px solid var(--border);
+  opacity:0;transform:translateY(20px);
+  transition:all 0.6s ease;
+}
+/* ✅ FIX: was .exp-row.visible — JS adds .on, not .visible */
+.exp-row.on{opacity:1;transform:translateY(0);}
+.exp-row:first-child{border-top:1px solid var(--border);}
+.exp-yr{
+  font-size:0.8rem;font-weight:600;color:var(--blue);
+  letter-spacing:0.5px;padding-top:4px;
+}
+.exp-title{font-family:var(--font-head);font-size:1.2rem;font-weight:700;color:var(--dark);margin-bottom:4px;}
+.exp-co{font-size:0.8rem;color:var(--teal);font-weight:600;letter-spacing:0.5px;margin-bottom:12px;}
+.exp-desc{font-size:0.87rem;color:var(--gray);line-height:1.8;margin-bottom:16px;max-width:540px;}
+.exp-pills{display:flex;flex-wrap:wrap;gap:6px;}
+.pill{
+  font-size:0.72rem;font-weight:500;padding:4px 12px;
+  border-radius:20px;background:var(--blue-light);color:var(--blue);
+  border:1px solid var(--blue-pale);
+}
+
+/* ── PROJECTS ── */
+#projects{background:var(--white);}
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.proj-card{
+  border-radius:16px;overflow:hidden;
+  border:1px solid var(--border);
+  transition:all 0.3s;
+  background:var(--white);
+  box-shadow:0 2px 8px rgba(0,0,0,0.04);
+}
+.proj-card:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(37,99,235,0.12);border-color:var(--blue);}
+.proj-thumb{
+  height:180px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:3rem;position:relative;
+}
+.proj-thumb.c1{background:linear-gradient(135deg,var(--blue-light),#dbeafe);}
+.proj-thumb.c2{background:linear-gradient(135deg,var(--teal-light),#ccfbf1);}
+.proj-thumb.c3{background:linear-gradient(135deg,var(--orange-light),#ffedd5);}
+.proj-thumb.c4{background:linear-gradient(135deg,#f3e8ff,#ede9fe);}
+.proj-thumb.c5{background:linear-gradient(135deg,#fef9c3,#fef3c7);}
+.proj-thumb.c6{background:linear-gradient(135deg,#fce7f3,#fdf2f8);}
+.proj-label{
+  position:absolute;top:16px;right:16px;
+  font-size:0.65rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  padding:4px 10px;border-radius:20px;
+}
+.lbl-blue{background:var(--blue);color:var(--white);}
+.lbl-teal{background:var(--teal);color:var(--white);}
+.lbl-orange{background:var(--orange);color:var(--white);}
+.lbl-purple{background:#7c3aed;color:var(--white);}
+.lbl-yellow{background:#d97706;color:var(--white);}
+.lbl-pink{background:#db2777;color:var(--white);}
+.proj-body{padding:24px;}
+.proj-title{font-size:1rem;font-weight:700;color:var(--dark);margin-bottom:8px;}
+.proj-desc{font-size:0.82rem;color:var(--gray);line-height:1.7;margin-bottom:16px;}
+.proj-link{
+  font-size:0.78rem;font-weight:600;color:var(--blue);
+  text-decoration:none;display:inline-flex;align-items:center;gap:4px;
+  transition:gap 0.2s;
+}
+.proj-link:hover{gap:8px;}
+
+/* ── CERTIFICATIONS ── */
+#certifications{background:var(--bg);}
+/* ✅ FIX: changed to 3-column grid so 9 cards sit evenly (3×3) */
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.cert-card{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:14px;padding:24px;
+  display:flex;gap:16px;align-items:flex-start;
+  transition:all 0.3s;
+  box-shadow:0 2px 6px rgba(0,0,0,0.03);
+}
+.cert-card:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 8px 24px rgba(37,99,235,0.08);}
+.cert-icon{
+  width:46px;height:46px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;flex-shrink:0;
+}
+.ci-blue{background:var(--blue-light);}
+.ci-teal{background:var(--teal-light);}
+.ci-orange{background:var(--orange-light);}
+.ci-purple{background:#f3e8ff;}
+.cert-title{font-size:0.9rem;font-weight:700;color:var(--dark);margin-bottom:4px;}
+.cert-from{font-size:0.75rem;color:var(--blue);font-weight:600;margin-bottom:2px;}
+.cert-yr{font-size:0.72rem;color:var(--gray-light);}
+
+/* ── CONTACT ── */
+#contact{background:var(--white);}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
+.contact-info-cards{display:flex;flex-direction:column;gap:14px;margin-bottom:36px;}
+.ci-card{
+  display:flex;align-items:center;gap:16px;
+  background:var(--bg);border:1px solid var(--border);
+  border-radius:12px;padding:16px 20px;
+  transition:all 0.2s;
+}
+.ci-card:hover{border-color:var(--blue);background:var(--blue-light);}
+.ci-card-icon{
+  width:40px;height:40px;border-radius:10px;
+  background:var(--blue-light);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;flex-shrink:0;
+}
+.ci-card:hover .ci-card-icon{background:var(--blue);color:var(--white);}
+.ci-card-label{font-size:0.7rem;color:var(--gray-light);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:2px;}
+.ci-card-val{font-size:0.9rem;font-weight:600;color:var(--dark);}
+.form-box{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:20px;padding:36px;
+  box-shadow:0 4px 24px rgba(37,99,235,0.06);
+}
+.form-title{font-family:var(--font-head);font-size:1.3rem;font-weight:700;color:var(--dark);margin-bottom:24px;}
+.fg{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;}
+.fg label{font-size:0.75rem;font-weight:600;color:var(--dark);letter-spacing:0.3px;}
+.fg input,.fg textarea,.fg select{
+  padding:11px 14px;
+  border:1.5px solid var(--border);border-radius:8px;
+  font-family:var(--font-body);font-size:0.88rem;color:var(--dark);
+  background:var(--white);outline:none;transition:border-color 0.2s,box-shadow 0.2s;
+  width:100%;
+}
+.fg input:focus,.fg textarea:focus,.fg select:focus{
+  border-color:var(--blue);
+  box-shadow:0 0 0 3px rgba(37,99,235,0.08);
+}
+.fg textarea{height:110px;resize:none;}
+.fg select{appearance:none;cursor:pointer;}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.btn-submit{
+  width:100%;padding:14px;background:var(--blue);color:var(--white);
+  border:none;border-radius:8px;font-family:var(--font-body);
+  font-size:0.88rem;font-weight:600;cursor:pointer;
+  transition:all 0.25s;margin-top:4px;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+}
+.btn-submit:hover{background:var(--blue-dark);transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,99,235,0.25);}
+.form-success{
+  display:none;text-align:center;padding:12px;
+  background:var(--teal-light);border-radius:8px;
+  font-size:0.85rem;font-weight:600;color:var(--teal);
+  margin-top:12px;
+}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--dark);
+  padding:48px 60px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;
+}
+.footer-logo{font-family:var(--font-head);font-size:1.3rem;font-weight:700;color:var(--white);}
+.footer-logo span{color:var(--blue);}
+.footer-nav{display:flex;gap:28px;flex-wrap:wrap;}
+.footer-nav a{font-size:0.8rem;color:var(--gray-light);text-decoration:none;transition:color 0.2s;}
+.footer-nav a:hover{color:var(--blue);}
+.footer-copy{font-size:0.75rem;color:rgba(148,163,184,0.5);}
+
+/* BACK TOP */
+#topBtn{
+  position:fixed;bottom:32px;right:32px;
+  width:44px;height:44px;border-radius:50%;
+  background:var(--blue);color:var(--white);
+  border:none;font-size:1rem;cursor:pointer;
+  display:none;align-items:center;justify-content:center;
+  box-shadow:0 4px 16px rgba(37,99,235,0.3);
+  transition:all 0.25s;z-index:999;
+}
+#topBtn:hover{background:var(--blue-dark);transform:translateY(-3px);}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeLeft{from{opacity:0;transform:translateX(32px);}to{opacity:1;transform:translateX(0);}}
+.reveal{opacity:0;transform:translateY(24px);transition:all 0.7s cubic-bezier(0.16,1,0.3,1);}
+.reveal.on{opacity:1;transform:translateY(0);}
+.reveal-r{opacity:0;transform:translateX(24px);transition:all 0.7s cubic-bezier(0.16,1,0.3,1);}
+.reveal-r.on{opacity:1;transform:translateX(0);}
+.reveal-l{opacity:0;transform:translateX(-24px);transition:all 0.7s cubic-bezier(0.16,1,0.3,1);}
+.reveal-l.on{opacity:1;transform:translateX(0);}
+
+/* MOBILE */
+@media(max-width:900px){
+  nav{padding:0 20px;height:60px;}
+  .nav-ul,.nav-hire{display:none;}
+  .nav-ul.open{display:flex;flex-direction:column;position:absolute;top:60px;left:0;right:0;background:var(--white);border-bottom:1px solid var(--border);padding:20px;gap:16px;}
+  .hbg{display:flex;}
+  #hero{grid-template-columns:1fr;padding:90px 20px 60px;gap:48px;}
+  .section{padding:70px 20px;}
+  #about .section{grid-template-columns:1fr;gap:40px;padding-top:70px;padding-bottom:70px;}
+  .skills-grid,.proj-grid{grid-template-columns:1fr;}
+  /* ✅ FIX: cert-grid mobile back to 1 column */
+  .cert-grid{grid-template-columns:1fr;}
+  .contact-layout{grid-template-columns:1fr;gap:40px;}
+  .stats-strip{grid-template-columns:1fr 1fr;}
+  .ss-item{border-right:none;border-bottom:1px solid rgba(255,255,255,0.06);}
+  .exp-row{grid-template-columns:1fr;gap:8px;}
+  footer{flex-direction:column;text-align:center;padding:32px 20px;}
+  .fg-row{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="logo" href="#hero"><span>Er.AshishKumar Taviyad</span></a>
+  <ul class="nav-ul" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-hire" href="#contact">Hire Me</a>
+  <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-badge">🟢 Available for Work</div>
+    <h1 class="hero-name">Hi, I'm<br/><span>Er.AshishKumar Taviyad</span></h1>
+    <p class="hero-role">
+      <strong>Digital Marketer</strong> · SEO Executive · Web Developer · Graphic Designer
+    </p>
+    <p class="hero-desc">I help businesses grow online through smart digital marketing, powerful SEO strategies, clean web development, and eye-catching graphic design.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-blue">View My Work →</a>
+      <a href="#" class="btn-outline-blue" id="dlcv">⬇ Download CV</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="profile-card">
+      <div class="float-badge fb1">🔍 SEO Expert</div>
+      <div class="float-badge fb2">📈 +300% Traffic</div>
+      <div class="profile-ring">
+        <img src="Ashishkumar Taviyad.jpeg" alt="Er.Ashish Kumar Taviyad"/>
+      </div>
+      <div class="profile-name">Er.AshishKumar Taviyad</div>
+      <div class="profile-title">Digital Marketing · SEO · Web Dev · Design</div>
+      <div class="profile-chips">
+        <span class="chip chip-blue">Digital Marketing</span>
+        <span class="chip chip-teal">SEO</span>
+        <span class="chip chip-orange">Web Dev</span>
+        <span class="chip chip-blue">Graphic Design</span>
+      </div>
+      <div class="profile-divider"></div>
+      <div class="profile-stat-row">
+        <div class="p-stat"><div class="p-stat-n">5+</div><div class="p-stat-l">Years</div></div>
+        <div class="p-stat"><div class="p-stat-n">50+</div><div class="p-stat-l">Projects</div></div>
+        <div class="p-stat"><div class="p-stat-n">30+</div><div class="p-stat-l">Clients</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="ss-item"><div class="ss-n" data-target="5">0</div><div class="ss-l">Years Experience</div></div>
+  <div class="ss-item"><div class="ss-n" data-target="50">0</div><div class="ss-l">Projects Completed</div></div>
+  <div class="ss-item"><div class="ss-n" data-target="30">0</div><div class="ss-l">Happy Clients</div></div>
+  <div class="ss-item"><div class="ss-n" data-target="10">0</div><div class="ss-l">Certifications</div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" style="background:var(--bg);padding:0;">
+  <div class="section">
+    <div class="reveal-l">
+      <div style="position:relative;">
+        <img class="about-img-main" src="Ashishkumar Taviyad.jpeg" alt="Er.AshishKumar Taviyad"/>
+        <div class="about-img-card">
+          <div class="about-img-card-icon">🏆</div>
+          <div class="aic-text"><div class="aic-n">10+</div><div class="aic-l">Certifications</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-r">
+      <div class="sec-tag">Who I Am</div>
+      <h2 class="sec-title">About <span>Me</span></h2>
+      <p style="font-size:0.92rem;color:var(--gray);line-height:1.8;margin-bottom:16px;">I'm <strong style="color:var(--dark);">Er.AshishKumar Taviyad</strong> — a passionate digital professional who loves helping brands succeed online. I combine creativity with data to deliver real, measurable results.</p>
+      <div class="about-list">
+        <div class="ab-row"><div class="ab-icon">🎯</div><div class="ab-text"><strong>Google-Certified Professional</strong>SEO &amp; Digital Marketing certified with proven results across 30+ clients.</div></div>
+        <div class="ab-row"><div class="ab-icon">📈</div><div class="ab-text"><strong>300%+ Organic Growth</strong>Consistently delivered massive traffic increases through smart SEO strategies.</div></div>
+        <div class="ab-row"><div class="ab-icon">💻</div><div class="ab-text"><strong>Full-Stack Digital Skills</strong>From HTML/CSS to WordPress, Canva, Photoshop and all major SEO tools.</div></div>
+        <div class="ab-row"><div class="ab-icon">🤝</div><div class="ab-text"><strong>Open for Work</strong>Available for freelance projects and full-time opportunities.</div></div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="#contact" class="btn-blue">Let's Work Together →</a>
+        <a href="#" class="btn-outline-blue" id="dlcv2">⬇ Download Resume</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="padding:0;">
+  <div class="section">
+    <div class="reveal" style="text-align:center;margin-bottom:0;">
+      <div class="sec-tag" style="margin:0 auto 16px;">My Expertise</div>
+      <h2 class="sec-title">Skills &amp; <span>Tools</span></h2>
+      <p class="sec-sub" style="margin:0 auto 60px;text-align:center;">Everything I know and use to help clients win online.</p>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-cat">
+        <div class="sk-head"><div class="sk-icon blue">📈</div><div class="sk-title">Digital Marketing</div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Social Media Marketing</span><span>90%</span></div><div class="sk-track"><div class="sk-fill fill-blue" data-w="90"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Content Marketing</span><span>88%</span></div><div class="sk-track"><div class="sk-fill fill-blue" data-w="88"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Google Ads / PPC</span><span>80%</span></div><div class="sk-track"><div class="sk-fill fill-blue" data-w="80"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Email Marketing</span><span>82%</span></div><div class="sk-track"><div class="sk-fill fill-blue" data-w="82"></div></div></div>
+      </div>
+      <div class="skill-cat">
+        <div class="sk-head"><div class="sk-icon teal">🔍</div><div class="sk-title">SEO Expertise</div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>On-Page SEO</span><span>95%</span></div><div class="sk-track"><div class="sk-fill fill-teal" data-w="95"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Off-Page / Link Building</span><span>88%</span></div><div class="sk-track"><div class="sk-fill fill-teal" data-w="88"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Technical SEO</span><span>85%</span></div><div class="sk-track"><div class="sk-fill fill-teal" data-w="85"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Keyword Research</span><span>92%</span></div><div class="sk-track"><div class="sk-fill fill-teal" data-w="92"></div></div></div>
+      </div>
+      <div class="skill-cat">
+        <div class="sk-head"><div class="sk-icon orange">💻</div><div class="sk-title">Web Development</div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>HTML &amp; CSS</span><span>90%</span></div><div class="sk-track"><div class="sk-fill fill-orange" data-w="90"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>WordPress</span><span>88%</span></div><div class="sk-track"><div class="sk-fill fill-orange" data-w="88"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>JavaScript</span><span>70%</span></div><div class="sk-track"><div class="sk-fill fill-orange" data-w="70"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Responsive Design</span><span>85%</span></div><div class="sk-track"><div class="sk-fill fill-orange" data-w="85"></div></div></div>
+      </div>
+      <div class="skill-cat">
+        <div class="sk-head"><div class="sk-icon dark">🎨</div><div class="sk-title">Graphic Design</div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Canva Pro</span><span>95%</span></div><div class="sk-track"><div class="sk-fill fill-dark" data-w="95"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Adobe Photoshop</span><span>80%</span></div><div class="sk-track"><div class="sk-fill fill-dark" data-w="80"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Adobe Illustrator</span><span>75%</span></div><div class="sk-track"><div class="sk-fill fill-dark" data-w="75"></div></div></div>
+        <div class="sk-bar-wrap"><div class="sk-bar-top"><span>Brand Identity</span><span>85%</span></div><div class="sk-track"><div class="sk-fill fill-dark" data-w="85"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="background:var(--bg);padding:0;">
+  <div class="section">
+    <div class="reveal">
+      <div class="sec-tag">My Journey</div>
+      <h2 class="sec-title">Work <span>Experience</span></h2>
+      <p class="sec-sub">A track record of delivering results across agencies, freelance, and companies.</p>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-row">
+        <div class="exp-yr">2025 — Present</div>
+        <div class="exp-body">
+          <div class="exp-title">SEO Executive</div>
+          <div class="exp-co">🏢 Digicobweb · Full Time</div>
+          <div class="exp-desc">Led SEO strategies for 15+ clients, achieving consistent top-3 Google rankings. Managed technical audits, link building, and content optimization — delivering 200%+ average organic growth.</div>
+          <div class="exp-pills"><span class="pill">SEO</span><span class="pill">Google Analytics</span><span class="pill">Ahrefs</span><span class="pill">SEMrush</span><span class="pill">Technical SEO</span></div>
+        </div>
+      </div>
+      <div class="exp-row">
+        <div class="exp-yr">2024 — 2025</div>
+        <div class="exp-body">
+          <div class="exp-title">Freelance Web Developer &amp; Designer</div>
+          <div class="exp-co">💼 Self Employed · Freelance</div>
+          <div class="exp-desc">Designed and developed 20+ responsive websites for small businesses. Created brand identities, logos, and marketing materials focused on conversion and user experience.</div>
+          <div class="exp-pills"><span class="pill">WordPress</span><span class="pill">HTML/CSS</span><span class="pill">Canva</span><span class="pill">Photoshop</span></div>
+        </div>
+      </div>
+      <div class="exp-row">
+        <div class="exp-yr">2022 — 2026</div>
+        <div class="exp-body">
+          <div class="exp-title">B.tech IT Student</div>
+          <div class="exp-co">🏢 Ganpat University · Full Time</div>
+          <div class="exp-desc">Student At U.V patel College of Engineering</div>
+          <div class="exp-pills"><span class="pill">Social Media</span><span class="pill">Google Ads</span><span class="pill">Meta Ads</span><span class="pill">Content</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="padding:0;">
+  <div class="section">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-tag" style="margin:0 auto 16px;">Portfolio</div>
+      <h2 class="sec-title">Featured <span>Projects</span></h2>
+      <p class="sec-sub" style="margin:0 auto 60px;text-align:center;">Real work. Real results. Here's what I've built and achieved.</p>
+    </div>
+    <div class="proj-grid reveal">
+      <div class="proj-card">
+        <div class="proj-thumb c1">🛒<span class="proj-label lbl-blue">SEO</span></div>
+        <div class="proj-body">
+          <div class="proj-title">E-Commerce SEO Campaign</div>
+          <div class="proj-desc">300% organic traffic growth in 6 months. Top-3 rankings for 120+ keywords through technical SEO and content strategy.</div>
+          <a href="#" class="proj-link">View Case Study →</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb c2">🌐<span class="proj-label lbl-teal">Web Dev</span></div>
+        <div class="proj-body">
+          <div class="proj-title">Restaurant Website Redesign</div>
+          <div class="proj-desc">Modern responsive WordPress site. +150% online reservations, #1 local SEO ranking on Google.</div>
+          <a href="#" class="proj-link">View Project →</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb c3">📱<span class="proj-label lbl-orange">Social</span></div>
+        <div class="proj-body">
+          <div class="proj-title">Social Media Brand Campaign</div>
+          <div class="proj-desc">2K → 50K Instagram followers. $80K revenue generated through paid + organic social strategy.</div>
+          <a href="#" class="proj-link">View Campaign →</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb c4">🎨<span class="proj-label lbl-purple">Design</span></div>
+        <div class="proj-body">
+          <div class="proj-title">Brand Identity Design</div>
+          <div class="proj-desc">Full brand pack — logo, palette, typography, business cards, letterhead &amp; social media templates.</div>
+          <a href="#" class="proj-link">View Design →</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb c5">📊<span class="proj-label lbl-yellow">PPC</span></div>
+        <div class="proj-body">
+          <div class="proj-title">Google Ads PPC Campaign</div>
+          <div class="proj-desc">$10K/month budget → 4.5x ROAS, 65% lower CPA, 200+ qualified leads per month.</div>
+          <a href="#" class="proj-link">View Results →</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb c6">✍️<span class="proj-label lbl-pink">Content</span></div>
+        <div class="proj-body">
+          <div class="proj-title">Content Marketing Strategy</div>
+          <div class="proj-desc">12-month content plan with blog, infographics &amp; video scripts. 180% organic traffic growth.</div>
+          <a href="#" class="proj-link">View Strategy →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" style="background:var(--bg);padding:0;">
+  <div class="section">
+    <div class="reveal">
+      <div class="sec-tag">Credentials</div>
+      <h2 class="sec-title">Certifications &amp; <span>Awards</span></h2>
+      <p class="sec-sub">Verified skills backed by top industry certifications and real achievements.</p>
+    </div>
+    <div class="cert-grid reveal">
+      <div class="cert-card"><div class="cert-icon ci-blue">🏅</div><div><div class="cert-title">Google Analytics Certification</div><div class="cert-from">Google · Official</div><div class="cert-yr">2023</div></div></div>
+      <div class="cert-card"><div class="cert-icon ci-teal">🎯</div><div><div class="cert-title">Google Ads Search Certification</div><div class="cert-from">Google Skillshop</div><div class="cert-yr">2023</div></div></div>
+      <div class="cert-card"><div class="cert-icon ci-blue">🔍</div><div><div class="cert-title">SEO Fundamentals Certificate</div><div class="cert-from">SEMrush Academy</div><div class="cert-yr">2022</div></div></div>
+      <div class="cert-card"><div class="cert-icon ci-orange">📈</div><div><div class="cert-title">Digital Marketing Course</div><div class="cert-from">Reliance Academy / Skill India</div><div class="cert-yr">2022</div></div></div>
+      <div class="cert-card"><div class="cert-icon ci-purple">📱</div><div><div class="cert-title">Social Media Marketing</div><div class="cert-from">Meta Blueprint</div><div class="cert-yr">2023</div></div></div>
+      <div class="cert-card"><div class="cert-icon ci-orange">🏆</div><div><div class="cert-title">Best SEO Campaign Award</div><div class="cert-from">Digital Excellence Awards</div><div class="cert-yr">2023</div></div></div>
+      <div class="cert-card"><div class="cert-icon ci-blue">⭐</div><div><div class="cert-title">Advanced SEO-II</div><div class="cert-from">HubSpot Academy</div><div class="cert-yr">2026</div></div></div>
+      <div class="cert-card"><div class="cert-icon ci-teal">🎓</div><div><div class="cert-title">Google Cyber Security</div><div class="cert-from">Google - Coursera</div><div class="cert-yr">2024</div></div></div>
+      <div class="cert-card"><div class="cert-icon ci-teal">🎓</div><div><div class="cert-title">Inbound Marketing Certified</div><div class="cert-from">HubSpot Academy</div><div class="cert-yr">2021</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding:0;">
+  <div class="section">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-tag" style="margin:0 auto 16px;">Get In Touch</div>
+      <h2 class="sec-title">Let's Work <span>Together</span></h2>
+      <p class="sec-sub" style="margin:0 auto 60px;text-align:center;">Have a project? Looking for an expert? I'd love to hear from you!</p>
+    </div>
+    <div class="contact-layout">
+      <div class="reveal-l">
+        <div class="contact-info-cards">
+          <div class="ci-card"><div class="ci-card-icon">📧</div><div><div class="ci-card-label">Email</div><div class="ci-card-val">ashishtaviyad142@gmail.com</div></div></div>
+          <div class="ci-card"><div class="ci-card-icon">📱</div><div><div class="ci-card-label">Phone / WhatsApp</div><div class="ci-card-val">+91 7874268098</div></div></div>
+          <div class="ci-card"><div class="ci-card-icon">📍</div><div><div class="ci-card-label">Location</div><div class="ci-card-val">Dahod, India</div></div></div>
+          <div class="ci-card"><div class="ci-card-icon">💼</div><div><div class="ci-card-label">Availability</div><div class="ci-card-val">Open to Freelance &amp; Full-time</div></div></div>
+        </div>
+        <a href="#" class="btn-blue" id="dlcv3" style="display:inline-flex;">⬇ Download Resume / CV</a>
+      </div>
+      <div class="reveal-r">
+        <div class="form-box">
+          <div class="form-title">Send a Message 💬</div>
+          <div class="fg-row">
+            <div class="fg"><label>Your Name</label><input type="text" id="fn" placeholder="Your Name"/></div>
+            <div class="fg"><label>Email Address</label><input type="email" id="fe" placeholder="yourname@example.com"/></div>
+          </div>
+          <div class="fg"><label>Subject</label><input type="text" id="fs" placeholder="SEO / Website Development / Design..."/></div>
+          <div class="fg">
+            <label>Service Needed</label>
+            <select id="fsr">
+              <option value="">Select a service...</option>
+              <option>SEO Services</option><option>Digital Marketing</option>
+              <option>Web Development</option><option>Graphic Design</option>
+              <option>Full Package</option>
+            </select>
+          </div>
+          <div class="fg"><label>Your Message</label><textarea id="fm" placeholder="Tell me about your project..."></textarea></div>
+          <button class="btn-submit" onclick="send()">Send Message ✉️</button>
+          <div class="form-success" id="fsuc">✅ Message sent! I'll reply within 24 hours.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><span>Er.AshishKumar Taviyad</span></div>
+  <div class="footer-nav">
+    <a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#experience">Experience</a><a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+  </div>
+  <div class="footer-copy">© 2026 Er.AshishKumar Taviyad · All Rights Reserved</div>
+</footer>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Er.AshishKumar Taviyad","jobTitle":"Digital Marketing Expert, SEO Executive, Web Developer, Graphic Designer","url":"https://ashishkumar.com","email":"ashishtaviyad142@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Dahod","addressCountry":"India"},"knowsAbout":["Digital Marketing","SEO","Web Development","Graphic Design","Google Ads","Social Media Marketing"]}
+</script>
+
+<script>
+// NAV scroll + back-to-top
+window.addEventListener('scroll',()=>{
+  document.getElementById('topBtn').style.display = window.scrollY > 400 ? 'flex' : 'none';
+});
+
+// Hamburger menu
+document.getElementById('hbg').addEventListener('click',()=>{
+  document.getElementById('navLinks').classList.toggle('open');
+});
+document.querySelectorAll('.nav-ul a').forEach(a => a.addEventListener('click',()=>{
+  document.getElementById('navLinks').classList.remove('open');
+}));
+
+// ✅ FIX: Single observer adds .on to ALL animated elements including .exp-row
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(x => { if(x.isIntersecting) x.target.classList.add('on'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal, .reveal-r, .reveal-l, .exp-row').forEach(el => obs.observe(el));
+
+// Skill bars animate on scroll
+const so = new IntersectionObserver(entries => {
+  if(entries[0].isIntersecting){
+    document.querySelectorAll('.sk-fill').forEach(b => b.style.width = b.dataset.w + '%');
+    so.disconnect();
+  }
+}, { threshold: 0.2 });
+const ss = document.getElementById('skills');
+if(ss) so.observe(ss);
+
+// Counting animation for stats
+function count(el, target){
+  let n = 0;
+  const step = Math.ceil(target / 50);
+  const iv = setInterval(()=>{
+    n = Math.min(n + step, target);
+    el.textContent = n + '+';
+    if(n >= target) clearInterval(iv);
+  }, 28);
+}
+const co = new IntersectionObserver(entries => {
+  if(entries[0].isIntersecting){
+    document.querySelectorAll('.ss-n').forEach(el => count(el, +el.dataset.target));
+    co.disconnect();
+  }
+}, { threshold: 0.3 });
+const sb = document.querySelector('.stats-strip');
+if(sb) co.observe(sb);
+
+// Contact form submit
+function send(){
+  const n = document.getElementById('fn').value.trim();
+  const e = document.getElementById('fe').value.trim();
+  if(!n || !e){ alert('Please enter your name and email.'); return; }
+  const s = document.getElementById('fsuc');
+  s.style.display = 'block';
+  ['fn','fe','fs','fm'].forEach(id => document.getElementById(id).value = '');
+  setTimeout(() => s.style.display = 'none', 5000);
+}
+
+// CV download placeholder
+['dlcv','dlcv2','dlcv3'].forEach(id => {
+  const el = document.getElementById(id);
+  if(el) el.addEventListener('click', e => {
+    e.preventDefault();
+    alert('📄 Link your resume PDF to enable download!');
+  });
+});
+
+// Active nav highlight on scroll
+const secs = document.querySelectorAll('section[id]');
+window.addEventListener('scroll',()=>{
+  let cur = '';
+  secs.forEach(s => { if(window.scrollY >= s.offsetTop - 100) cur = s.id; });
+  document.querySelectorAll('.nav-ul a').forEach(a => {
+    a.style.color = a.getAttribute('href') === '#' + cur ? 'var(--blue)' : '';
+  });
+});
+</script>
+</body>
+</html>
